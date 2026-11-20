@@ -1,3 +1,5 @@
+You pick a time limit, and Nepenthe deletes:
+
 | What | Rule |
 |---|---|
 | History | Every visit older than the limit, including old visits to sites you still use. |
