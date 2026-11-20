@@ -1,0 +1,19 @@
+```bash
+npm start                   # run Nepenthe in a fresh Firefox profile; reloads on save
+npm test                    # unit tests (fake browser API)
+npm run e2e                 # real headless Firefox, ~90s; FIREFOX=/path/to/firefox to override
+npm run release -- 0.1.6    # release a new version to addons.mozilla.org (see [[Releasing]])
+npm run amo-status          # review status of every version on addons.mozilla.org
+npm run sign                # sign an unlisted build on addons.mozilla.org
+npm run install-signed      # install the newest signed build in Firefox
+npm run build-psl -- public_suffix_list.dat   # refresh src/psl-data.js from a new Public Suffix List
+```
+
+## Layout
+
+- `src/sweep.js`: decides what is stale and deletes it.
+- `src/domain.js`: groups hosts into sites.
+- `src/background.js`: scheduling and messages.
+- `options/`: the settings page.
+
+Releases are covered in [[Releasing]].
