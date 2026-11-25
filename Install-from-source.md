@@ -1,4 +1,6 @@
-Release builds of Firefox only install signed extensions, so pick one of these:
+The easy way is the store: open <https://addons.mozilla.org/firefox/addon/nepenthe/> in Firefox and click **Add to Firefox**. Updates then arrive on their own.
+
+To run it from this source instead: release builds of Firefox only install signed extensions, so pick one of these:
 
 1. **Sign it yourself (permanent, any Firefox).** Create API keys at <https://addons.mozilla.org/developers/addon/api/key/> (sign in with a Mozilla account). In a terminal in a clone of the repository, run:
    ```bash

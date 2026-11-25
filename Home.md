@@ -2,6 +2,8 @@ Nepenthe is a Firefox extension that gives your browsing history disappearing me
 
 It starts switched off. Before the first run it shows what would be deleted and asks you to confirm. It keeps no record of the sites you visit and sends nothing anywhere.
 
+[Install Nepenthe from addons.mozilla.org](https://addons.mozilla.org/firefox/addon/nepenthe/).
+
 ## Using it
 
 - [[What gets deleted]]: the rule for each kind of data, which sites count as active, and the keep list.
