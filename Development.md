@@ -8,6 +8,7 @@ npm run listing             # show how the store listing differs from amo-metada
 npm run sign                # sign an unlisted build on addons.mozilla.org
 npm run install-signed      # install the newest signed build in Firefox
 npm run build-psl -- public_suffix_list.dat   # refresh src/psl-data.js from a new Public Suffix List
+npm run build-icon          # redraw amo-icon.png, the store listing's icon, from icons/icon.svg
 npm run wiki                # show what the wiki would gain from this README; add `-- --push` to update it
 ```
 
