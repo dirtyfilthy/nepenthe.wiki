@@ -10,6 +10,7 @@ It starts switched off. Before the first run it shows what would be deleted and 
 - [[Bad night]]: forget the last few hours right away.
 - [[What it cannot erase]]: the limits of what Firefox lets an extension delete.
 - [[Turn off search and form history]]: the one thing you have to switch off in Firefox yourself.
+- [[Clear leftover site storage]]: remove the storage folders Firefox won't let an extension delete.
 
 ## Building it
 
