@@ -10,4 +10,5 @@
 **Building it**
 - [[Install from source]]
 - [[Development]]
+- [[Deep clean]]
 - [[Releasing]]

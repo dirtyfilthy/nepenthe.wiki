@@ -16,6 +16,7 @@ It starts switched off. Before the first run it shows what would be deleted and 
 
 - [[Install from source]]: sign your own build, or load it temporarily.
 - [[Development]]: commands and code layout.
+- [[Deep clean]]: a script for macOS that removes what an extension can't, while Firefox is closed.
 - [[Releasing]]: how a version gets to addons.mozilla.org.
 
 The code, the [changelog](https://github.com/dirtyfilthy/nepenthe/blob/main/CHANGELOG.md) and the [issue tracker](https://github.com/dirtyfilthy/nepenthe/issues) are in the [repository](https://github.com/dirtyfilthy/nepenthe).
